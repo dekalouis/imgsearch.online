@@ -411,3 +411,7 @@ Anonymous folders (`user_id = NULL`) with **zero `user_folders` entries** are au
 - Folders with at least one `user_folders` entry are **never** TTL-deleted (they belong to a signed-in user).
 - The cleanup job runs daily at **03:00 UTC** via ARQ cron (`cleanup_stale_anonymous_folders` in `backend/app/worker/tasks.py`).
 - Deletion removes the database row, all `ImageEmbedding` records (via `ON DELETE CASCADE`), and all R2 objects (thumbnails + previews).
+
+## License
+
+[MIT](LICENSE)
