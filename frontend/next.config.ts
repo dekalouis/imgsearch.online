@@ -5,10 +5,10 @@ const apiUrl = process.env.NEXT_PUBLIC_API_URL ?? "";
 
 const csp = [
   "default-src 'self'",
-  `connect-src 'self' ${apiUrl} https://*.ingest.sentry.io https://*.clerk.accounts.dev https://clerk.imgsearch.online https://www.googletagmanager.com https://www.google-analytics.com`,
-  `script-src 'self' 'unsafe-inline' ${process.env.NODE_ENV === "development" ? "'unsafe-eval'" : ""} https://*.clerk.accounts.dev https://clerk.imgsearch.online https://www.googletagmanager.com https://challenges.cloudflare.com`,
+  `connect-src 'self' ${apiUrl} https://*.ingest.sentry.io https://*.clerk.accounts.dev https://clerk.imgsearch.online`,
+  `script-src 'self' 'unsafe-inline' ${process.env.NODE_ENV === "development" ? "'unsafe-eval'" : ""} https://*.clerk.accounts.dev https://clerk.imgsearch.online https://challenges.cloudflare.com`,
   "frame-src https://*.clerk.accounts.dev https://clerk.imgsearch.online https://challenges.cloudflare.com",
-  "img-src 'self' data: blob: https://*.r2.dev https://*.cloudflarestorage.com https://*.clerk.accounts.dev https://clerk.imgsearch.online https://img.clerk.com https://bucket.imgsearch.online https://www.google-analytics.com https://www.googletagmanager.com",
+  "img-src 'self' data: blob: https://*.r2.dev https://*.cloudflarestorage.com https://*.clerk.accounts.dev https://clerk.imgsearch.online https://img.clerk.com https://bucket.imgsearch.online",
   "style-src 'self' 'unsafe-inline'",
   "font-src 'self'",
   "worker-src blob:",
